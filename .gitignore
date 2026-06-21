@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.table-csv-work/
+result.csv
+evidence.jsonl
+validation_report.md
+tmp-*/

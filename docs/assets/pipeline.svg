@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+  <rect width="1200" height="210" fill="#0f172a"/>
+  <style>.b{fill:#1e293b;stroke:#38bdf8;stroke-width:2}.t{fill:#f8fafc;font:20px sans-serif}.a{fill:#38bdf8}</style>
+  <g transform="translate(25 70)"><rect class="b" width="150" height="70" rx="12"/><text class="t" x="75" y="43" text-anchor="middle">原始长图</text></g>
+  <g transform="translate(220 70)"><rect class="b" width="150" height="70" rx="12"/><text class="t" x="75" y="43" text-anchor="middle">网格检测</text></g>
+  <g transform="translate(415 70)"><rect class="b" width="150" height="70" rx="12"/><text class="t" x="75" y="43" text-anchor="middle">批量 OCR</text></g>
+  <g transform="translate(610 70)"><rect class="b" width="150" height="70" rx="12"/><text class="t" x="75" y="43" text-anchor="middle">规则校验</text></g>
+  <g transform="translate(805 70)"><rect class="b" width="150" height="70" rx="12"/><text class="t" x="75" y="43" text-anchor="middle">局部盲验</text></g>
+  <g transform="translate(1000 70)"><rect class="b" width="175" height="70" rx="12"/><text class="t" x="87" y="43" text-anchor="middle">CSV + 证据</text></g>
+  <g class="a" font-family="sans-serif" font-size="34" text-anchor="middle">
+    <text x="197" y="115">›</text><text x="392" y="115">›</text><text x="587" y="115">›</text><text x="782" y="115">›</text><text x="977" y="115">›</text>
+  </g>
+</svg>

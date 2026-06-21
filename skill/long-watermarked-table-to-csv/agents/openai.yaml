@@ -1,0 +1,4 @@
+interface:
+  display_name: "Long Watermarked Table to CSV"
+  short_description: "Convert long tables into validated CSV"
+  default_prompt: "Use $long-watermarked-table-to-csv to convert this long table image into a faithful CSV with evidence and explicit review markers."

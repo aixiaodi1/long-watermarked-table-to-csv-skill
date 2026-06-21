@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" fill="#f8fafc"/>
+  <style>.h{fill:#1d4ed8}.c{fill:#fff;stroke:#94a3b8}.ht{fill:white;font:bold 20px sans-serif}.t{fill:#0f172a;font:19px sans-serif}.w{fill:#111827}.warn{fill:#b91c1c;font:bold 18px sans-serif}</style>
+  <text x="30" y="38" class="t">合成脱敏证据示例（不含真实业务数据）</text>
+  <g transform="translate(30 65)">
+    <rect class="h" width="220" height="55"/><rect class="h" x="220" width="260" height="55"/><rect class="h" x="480" width="220" height="55"/><rect class="h" x="700" width="240" height="55"/>
+    <text class="ht" x="110" y="35" text-anchor="middle">公司</text><text class="ht" x="350" y="35" text-anchor="middle">产品</text><text class="ht" x="590" y="35" text-anchor="middle">收益率</text><text class="ht" x="820" y="35" text-anchor="middle">现金流</text>
+    <rect class="c" y="55" width="220" height="75"/><rect class="c" x="220" y="55" width="260" height="75"/><rect class="c" x="480" y="55" width="220" height="75"/><rect class="c" x="700" y="55" width="240" height="75"/>
+    <text class="t" x="110" y="101" text-anchor="middle">Z某人寿</text><rect class="w" x="265" y="79" width="170" height="28" rx="4"/><text class="t" x="590" y="101" text-anchor="middle">3.50%</text><text class="t" x="820" y="101" text-anchor="middle">-20.01</text>
+    <rect class="c" y="130" width="220" height="75"/><rect class="c" x="220" y="130" width="260" height="75"/><rect class="c" x="480" y="130" width="220" height="75"/><rect class="c" x="700" y="130" width="240" height="75"/>
+    <text class="t" x="110" y="176" text-anchor="middle">R某保险</text><rect class="w" x="265" y="154" width="170" height="28" rx="4"/><text class="warn" x="590" y="176" text-anchor="middle">⚠待人工确认</text><text class="t" x="820" y="176" text-anchor="middle">/</text>
+  </g>
+  <text x="30" y="315" class="warn">黑色区域表示已打码文本；“/”可为原图有效值，不能当作 OCR 失败占位符。</text>
+</svg>
